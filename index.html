@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09251d">
+  <title>Patuakhali Strangers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">P</span> Patuakhali Strangers</a>
+      <span class="online"><i></i> Community chat</span>
+    </header>
+
+    <section id="welcome" class="welcome panel">
+      <div class="eyebrow">PATUAKHALI COMMUNITY</div>
+      <h1>পটুয়াখালীর মানুষের সঙ্গে<br><em>পরিচিত হও।</em></h1>
+      <p class="intro">জেলার মানুষের সঙ্গে ভদ্রভাবে কথা বলো, নতুন বন্ধু ও পরিচিতি তৈরি করো।</p>
+      <div class="features">
+        <span>✦ শুধু টেক্সট</span><span>✦ Guest প্রবেশ</span><span>✦ রিপোর্ট সুবিধা</span>
+      </div>
+      <label class="field-label" for="nickname">চ্যাটে যে নাম দেখাবে</label>
+      <input id="nickname" maxlength="20" autocomplete="nickname" placeholder="একটি ডাকনাম লিখো">
+      <label class="agree"><input id="rules" type="checkbox"> আমি কমিউনিটির নিয়ম মেনে চলব এবং ব্যক্তিগত তথ্য শেয়ার করব না।</label>
+      <button id="enter" class="primary" disabled>কমিউনিটি চ্যাটে প্রবেশ →</button>
+      <p class="fine">এটি একটি মডারেটেড কমিউনিটি রুম—অপরিচিত ব্যক্তির সঙ্গে স্বয়ংক্রিয় ব্যক্তিগত ম্যাচ নয়।</p>
+    </section>
+
+    <section id="chat" class="chat panel hidden">
+      <div class="room-head">
+        <div><div class="eyebrow">PUBLIC ROOM</div><h2>পটুয়াখালী কমিউনিটি</h2><p>সবার জন্য একটি সাধারণ চ্যাটরুম</p></div>
+        <button id="leave" class="ghost">বের হও</button>
+      </div>
+      <div id="notice" class="notice">সতর্কতা: ফোন নম্বর, ঠিকানা, স্কুল/কলেজের পরিচয় বা ব্যক্তিগত ছবি শেয়ার করবে না।</div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="empty">স্বাগতম! প্রথম বার্তা লিখে পরিচয় দাও—ব্যক্তিগত তথ্য ছাড়া।</div>
+      </div>
+      <form id="sendForm" class="composer">
+        <input id="messageInput" maxlength="500" placeholder="একটি বার্তা লিখো..." autocomplete="off">
+        <button class="primary send" type="submit">পাঠাও</button>
+      </form>
+      <div class="chat-actions"><button id="report" class="linkbtn">⚑ রিপোর্ট</button><span>অশোভন বার্তা দেখলে রিপোর্ট করো।</span></div>
+    </section>
+
+    <footer>একটি নিরাপদ, সম্মানজনক পটুয়াখালী কমিউনিটি গড়ে তুলি।</footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
